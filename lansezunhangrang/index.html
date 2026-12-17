@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蓝色遵航_遵航蓝色系航空物流_遵义航空货运服务</title>
+<meta name="description" content="蓝色遵航专注遵义航空货运与蓝色系航空物流服务，提供仓配一体、冷链运输、跨境电商清关与时效保障方案，服务贵州及西南地区企业客户。">
+<meta name="keywords" content="蓝色遵航,遵航蓝色系航空物流,遵义航空货运,贵州冷链物流,跨境电商清关">
+<meta name="author" content="蓝色遵航">
+<meta property="og:title" content="蓝色遵航_遵航蓝色系航空物流_遵义航空货运服务">
+<meta property="og:description" content="蓝色遵航提供遵义航空货运、冷链运输、仓配一体与跨境电商清关服务，蓝色系航空物流时效保障方案。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3f8f'/%3E%3Cpath d='M12 38l16-6 22-14-8 20-14 4-10 8z' fill='%2359b6f5'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0b3f8f;
+  --brand-2:#1565c0;
+  --brand-3:#59b6f5;
+  --ink:#122036;
+  --muted:#5b6b82;
+  --line:#dbe4f0;
+  --bg:#f4f8fd;
+  --card:#ffffff;
+  --ok:#0f8a6a;
+  --warn:#c26a12;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(11,63,143,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1rem,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+::selection{background:#bfe2fb;color:#062a63}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.08rem,1.8vw,1.28rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:1px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .75rem;border-radius:10px;color:var(--ink);
+  font-size:.95rem;font-weight:600;text-decoration:none;transition:.22s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e2eefb;color:var(--brand)}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.nav-toggle:hover{background:#eaf3fd}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 82% -10%,rgba(89,182,245,.30),transparent 60%),
+    linear-gradient(160deg,#eaf3fd 0%,#f4f8fd 55%,#e6f1fc 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.6rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid #cfe2f7;color:var(--brand);
+  border-radius:999px;padding:.28rem .85rem;font-size:.83rem;font-weight:700;margin-bottom:1rem;
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--brand-3);box-shadow:0 0 0 4px rgba(89,182,245,.25)}
+.lead{color:var(--muted);font-size:clamp(1rem,1.5vw,1.1rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:12px;padding:.72rem 1.35rem;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(11,63,143,.25)}
+.btn-primary:hover{background:#0a3577;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#bcd8f5}
+.btn-ghost:hover{background:#eaf3fd;text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem}
+.stat b{display:block;font-size:clamp(1.15rem,2.2vw,1.5rem);color:var(--brand)}
+.stat span{font-size:.83rem;color:var(--muted)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #cfe2f7;background:#fff}
+.hero-figure figcaption{
+  position:absolute;left:.8rem;right:.8rem;bottom:.8rem;
+  background:rgba(11,63,143,.86);color:#fff;font-size:.82rem;
+  padding:.55rem .8rem;border-radius:10px;backdrop-filter:blur(6px);
+}
+
+/* ticker */
+.ticker{background:var(--brand);color:#eaf3fd;font-size:.86rem;overflow:hidden}
+.ticker-track{display:flex;gap:2.4rem;white-space:nowrap;padding:.55rem 0;animation:slide 26s linear infinite;width:max-content}
+.ticker-track span{opacity:.92}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none}}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:56em;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand-2);font-weight:800;font-size:.85rem;letter-spacing:2px;text-transform:uppercase}
+.section-head p{color:var(--muted);margin-top:.4rem}
+
+.card-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6f4}
+.card h3{color:var(--brand);margin-bottom:.45rem}
+.card p{color:var(--muted);margin-bottom:0;font-size:.95rem}
+.card .tagline{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:1px}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#e6f1fc;color:var(--brand);font-size:1.25rem;margin-bottom:.8rem;
+}
+
+/* service split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.55rem;color:var(--muted)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.15rem;height:1.15rem;border-radius:50%;background:#dff1ea;color:var(--ok);
+  font-size:.72rem;display:grid;place-items:center;font-weight:900;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.3rem;align-items:center}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;color:var(--muted);
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+#roadmapList{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.route-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s}
+.route-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.route-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.route-body{padding:1rem 1.1rem 1.2rem}
+.route-body h3{margin-bottom:.3rem;font-size:1.05rem}
+.route-meta{font-size:.82rem;color:var(--muted);margin-bottom:.4rem}
+.badge{display:inline-block;background:#e6f1fc;color:var(--brand);border-radius:6px;padding:.1rem .5rem;font-size:.76rem;font-weight:700;margin-bottom:.5rem}
+.empty-tip{display:none;color:var(--muted);padding:1rem;background:#fff;border:1px dashed var(--line);border-radius:12px}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:10px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(#b9d6f4,#e6f1fc)}
+.timeline li{position:relative;padding-left:2.2rem;margin-bottom:1.3rem}
+.timeline li::before{content:"";position:absolute;left:5px;top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--brand-3);box-shadow:0 0 0 4px #e6f1fc}
+.timeline time{display:block;font-size:.82rem;color:var(--brand-2);font-weight:800}
+.timeline p{margin:.25rem 0 0;color:var(--muted)}
+
+/* engagement */
+.engage{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.2rem}
+.pill-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.5rem 1.05rem;font-size:.9rem;font-weight:700;color:var(--brand);cursor:pointer;transition:.2s;
+}
+.pill-btn:hover{border-color:var(--brand-3);background:#eaf3fd}
+.pill-btn[aria-pressed="true"]{background:#e6f1fc;border-color:var(--brand-3)}
+.pill-btn.liked{background:#fdeaea;border-color:#f3b0b0;color:#c0392b}
+.pill-btn.saved{background:#eaf6f1;border-color:#a8dfc8;color:var(--ok)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;
+  transition:.2s;
+}
+details[open]{border-color:#b9d6f4;box-shadow:0 6px 18px rgba(11,63,143,.07)}
+summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;gap:.6rem;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:900}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--muted);font-size:.95rem}
+
+/* notes / comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-item{border-left:3px solid var(--brand-3);padding:.5rem 0 .5rem .9rem;margin-bottom:.9rem}
+.comment-item strong{color:var(--brand)}
+.comment-item p{margin:.2rem 0 0;color:var(--muted);font-size:.92rem}
+#moreComments{display:none}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#134b9e 60%,#1565c0);
+  color:#eaf3fd;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 44px rgba(11,63,143,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:#cbe3fb}
+.cta-form{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:1.1rem}
+.cta-form label{display:block;font-size:.84rem;font-weight:700;margin-bottom:.3rem;color:#dbeafc}
+.cta-form input{
+  width:100%;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.92);padding:.6rem .8rem;font-size:.95rem;color:var(--ink);
+  margin-bottom:.8rem;
+}
+.cta-form input:focus{outline:3px solid var(--brand-3);outline-offset:1px}
+.cta-form .btn-primary{background:#59b6f5;color:#062a63;width:100%;justify-content:center}
+.cta-form .btn-primary:hover{background:#7cc9f8}
+.form-msg{font-size:.86rem;color:#d6ecff;min-height:1.2em;margin:.4rem 0 0}
+
+/* footer */
+.site-footer{background:#0a2c60;color:#bdd5f2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a{color:#bdd5f2}
+.site-footer a:hover,.site-footer a:focus{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid #b9d6f4;
+  background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:#eaf3fd}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0a2c60;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:.28s;z-index:80;pointer-events:none;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{display:none;width:100%;margin-left:0}
+  .nav.open{display:block}
+  .header-inner{flex-wrap:wrap}
+  .nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0}
+  .nav a{padding:.7rem .8rem;background:#fff;border:1px solid var(--line)}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .collapse-sec{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蓝色遵航 首页">
+      <span class="logo-mark" aria-hidden="true">遵</span>蓝色遵航
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services" aria-current="page">业务板块</a></li>
+        <li><a href="#routes">航线网络</a></li>
+        <li><a href="#cold">冷链仓配</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>蓝色遵航 · 遵义航空货运次日达覆盖 42 个城市</span>
+    <span>蓝色系航空物流 · 蓝色遵航仁怀酱香白酒专线全年无间断</span>
+    <span>蓝色遵航冷链 · 2–8℃ 温控药品与生鲜运输双认证</span>
+    <span>蓝色遵航 · 跨境电商清关时效缩短至 4 小时</span>
+    <span>蓝色遵航 · 遵义新舟机场夜间货运航班执飞</span>
+    <span>蓝色遵航 · 遵义航空货运次日达覆盖 42 个城市</span>
+    <span>蓝色系航空物流 · 蓝色遵航仁怀酱香白酒专线全年无间断</span>
+    <span>蓝色遵航冷链 · 2–8℃ 温控药品与生鲜运输双认证</span>
+    <span>蓝色遵航 · 跨境电商清关时效缩短至 4 小时</span>
+    <span>蓝色遵航 · 遵义新舟机场夜间货运航班执飞</span>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>贵州 · 遵义新舟机场基地</span>
+        <h1 id="heroTitle">蓝色遵航，让遵义航空货运跑进蓝色时效里</h1>
+        <p class="lead">蓝色遵航是一家扎根遵义、面向西南的航空物流服务商。我们把“蓝色”理解为一种运输承诺：稳定、可追踪、可预期。从仁怀的酱香白酒，到湄潭的绿茶鲜叶，再到进口跨境电商包裹，蓝色遵航用蓝色系航空物流体系承接每一票货物的全链路运输。</p>
+        <p class="lead">基地在遵义新舟机场与城区双仓之间，蓝色遵航日均处理货邮吞吐量稳步提升，提供遵义航空货运、冷链运输、仓配一体、跨境清关四类主线服务，并配套一张可实时查询的运单节点网络。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">获取运输报价</a>
+          <a class="btn btn-ghost" href="#routes">查看航线网络</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>42<small>+</small></b><span>蓝色遵航直达城市</span></div>
+          <div class="stat"><b>4h</b><span>跨境清关平均时效</span></div>
+          <div class="stat"><b>2–8℃</b><span>冷链全程温控波动</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=70" alt="蓝色遵航航空货运货机在遵义新舟机场跑道上准备起飞，机身呈蓝色涂装" loading="eager" width="900" height="600">
+        <figcaption>蓝色遵航夜间货运航班，遵义新舟机场至华东、华南干线</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Business Lines</span>
+        <h2 id="servicesTitle">蓝色遵航的四条主线业务</h2>
+        <p>蓝色遵航把运输拆成可管理的四段能力：干线、冷链、仓配、清关。每一段都有独立团队负责，也都能单独采购，方便遵义本地企业按需组合。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">✈</div>
+          <span class="tagline">AIR FREIGHT</span>
+          <h3>遵义航空货运干线</h3>
+          <p>蓝色遵航在新舟机场拥有夜间出港舱位与常态化集货线路，覆盖华东、华南、华北、成渝四大方向。适合对时效敏感的电子元器件、精密仪器和季节性生活用品，门到门承诺 12 至 36 小时送达主要城市。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">❄</div>
+          <span class="tagline">COLD CHAIN</span>
+          <h3>蓝色系冷链运输</h3>
+          <p>蓝色遵航冷链提供 2–8℃ 药品与生鲜双温区方案，全程使用蓝色外观的温控箱与主动式温度记录仪。茶叶鲜叶采摘季、酱酒陶坛转运季，蓝色遵航会自动增加夜间冷班。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">▦</div>
+          <span class="tagline">WAREHOUSING</span>
+          <h3>仓配一体服务</h3>
+          <p>蓝色遵航在遵义城区与机场两侧设双仓，提供入库质检、贴标、分拣、越库与退货处理。酒类与茶类客户可享受专属货位，蓝色遵航系统支持库存批次与运单双向对账。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">⌘</div>
+          <span class="tagline">CROSS BORDER</span>
+          <h3>跨境电商清关</h3>
+          <p>蓝色遵航与口岸报关团队协作，提供 9610、9710 两种模式的申报通道。遵义本地电商卖家的出口小包可在蓝色遵航集货后统一申报，减少重复查验，平均清关时长压缩至 4 小时。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Network</span>
+        <h2 id="routesTitle">蓝色遵航航线与时效网络</h2>
+        <p>点击下方标签筛选蓝色遵航干线方向，筛选结果会即时更新。每条航线均标注参考时效与承运方式，便于安排发货节奏。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="航线方向筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部航线</button>
+        <button class="chip" data-filter="east" aria-pressed="false">华东</button>
+        <button class="chip" data-filter="south" aria-pressed="false">华南</button>
+        <button class="chip" data-filter="north" aria-pressed="false">华北</button>
+        <button class="chip" data-filter="chengyu" aria-pressed="false">成渝</button>
+      </div>
+
+      <div id="roadmapList">
+        <article class="route-card" data-cat="east">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=700&q=70" alt="蓝色遵航货机货舱装载遵义发往上海的航空集装箱" loading="lazy" width="700" height="440">
+          <div class="route-body">
+            <span class="badge">华东干线</span>
+            <h3>遵义—上海浦东</h3>
+            <p class="route-meta">参考时效 次日 14:00 前 · 每日夜班</p>
+            <p>蓝色遵航夜间集货后经新舟机场直飞，落地清关与分拨同步进行，适合精密仪器与高价值快消品。</p>
+          </div>
+        </article>
+        <article class="route-card" data-cat="south">
+          <img src="https://images.unsplash.com/photo-1570710891163-6d3b5c47248b?auto=format&fit=crop&w=700&q=70" alt="蓝色遵航停机坪上停靠的货运飞机与地面装卸车辆" loading="lazy" width="700" height="440">
+          <div class="route-body">
+            <span class="badge">华南干线</span>
+            <h3>遵义—广州白云</h3>
+            <p class="route-meta">参考时效 次日 10:00 前 · 隔日航班</p>
+            <p>蓝色遵航与广州地面派送团队直连，酱香白酒整箱货走专属支线，减少中转搬运次数。</p>
+          </div>
+        </article>
+        <article class="route-card" data-cat="north">
+          <img src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=700&q=70" alt="蓝色遵航货运仓库内整齐码放的蓝色周转箱与托盘货物" loading="lazy" width="700" height="440">
+          <div class="route-body">
+            <span class="badge">华北干线</span>
+            <h3>遵义—北京大兴</h3>
+            <p class="route-meta">参考时效 次日 16:00 前 · 每日夜班</p>
+            <p>承运药品、医疗耗材与冷链鲜货，蓝色遵航全程温度曲线可在客户端下载查验。</p>
+          </div>
+        </article>
+        <article class="route-card" data-cat="chengyu">
+          <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=700&q=70" alt="蓝色遵航城际货运卡车在高速公路上行驶，车身带蓝色标识" loading="lazy" width="700" height="440">
+          <div class="route-body">
+            <span class="badge">成渝干线</span>
+            <h3>遵义—成都双流</h3>
+            <p class="route-meta">参考时效 当日 20:00 前 · 每日三班</p>
+            <p>高频短驳与航空接驳组合，蓝色遵航为成渝客户提供早发晚到的稳定班表。</p>
+          </div>
+        </article>
+        <article class="route-card" data-cat="south">
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=700&q=70" alt="蓝色遵航人在货运站台核对运单与货物清单" loading="lazy" width="700" height="440">
+          <div class="route-body">
+            <span class="badge">华南支线</span>
+            <h3>遵义—深圳宝安</h3>
+            <p class="route-meta">参考时效 次日 12:00 前 · 隔日航班</p>
+            <p>面向跨境电商卖家的头程与紧急补货，蓝色遵航提供清关资料预审，减少口岸停留。</p>
+          </div>
+        </article>
+        <article class="route-card" data-cat="east">
+          <img src="https://images.unsplash.com/photo-1610642372651-fe6e7bc209ef?auto=format&fit=crop&w=700&q=70" alt="蓝色遵航冷链温控箱在机坪边装载，箱体为蓝色外壳" loading="lazy" width="700" height="440">
+          <div class="route-body">
+            <span class="badge">华东支线</span>
+            <h3>遵义—杭州萧山</h3>
+            <p class="route-meta">参考时效 次日 18:00 前 · 隔日航班</p>
+            <p>茶叶与生鲜主通道。蓝色遵航在采茶季增设冷班，鲜叶从湄潭到杭州不超过 9 小时。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前方向暂无蓝色遵航航班安排，可切换其他方向或联系客服确认加急方案。</p>
+    </div>
+  </section>
+
+  <section id="cold" aria-labelledby="coldTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=70" alt="蓝色遵航冷链仓库内工作人员检查温控箱温度读数" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <span class="kicker">Cold Chain</span>
+          <h2 id="coldTitle">蓝色遵航冷链：把温控做成一条看得见的曲线</h2>
+          <p>冷链的风险从来不在车上，而在每一次交接。蓝色遵航在遵义航空货运场景中，把温控拆成舱门开启、分拨搬运、机坪等待三个关键节点，每个节点都强制记录温度与耗时，形成完整曲线随运单交付。</p>
+          <ul class="check-list">
+            <li>2–8℃ 药品温区与 0–4℃ 生鲜温区分箱管理，互不混装</li>
+            <li>主动式记录仪每 5 分钟采样，异常自动推送至蓝色遵航值班群</li>
+            <li>蓝色遵航冷链箱体统一蓝色外壳，便于机坪快速识别与优先装载</li>
+            <li>超时或超温触发备用箱替换流程，30 分钟内完成货物转箱</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2 id="newsTitle">蓝色遵航近期动态与行业观察</h2>
+        <p>这里记录蓝色遵航的运营变化，也分享遵义航空货运领域值得留意的细节。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <p><strong>蓝色遵航航线上新：</strong>遵义—杭州萧山隔日航班进入常态化运行，采茶季之外增设鲜货拼舱位，蓝色遵航同步开放小票货预约。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <p><strong>蓝色遵航冷链升级：</strong>全部温控箱更换新一代主动记录仪，采样频率由 15 分钟提升至 5 分钟，历史曲线在客户端可直接导出。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <p><strong>蓝色遵航仓配扩容：</strong>机场侧仓新增 1200 平方米越库区，支持酱香白酒整托越库直装，减少一次落地搬运。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+          <p><strong>蓝色遵航跨境通道：</strong>9710 模式申报通道与口岸报关团队完成联调，遵义本地卖家出口包裹平均清关时长压缩至 4 小时。</p>
+        </li>
+      </ol>
+
+      <div class="engage" role="group" aria-label="互动操作">
+        <button class="pill-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+        <button class="pill-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="pill-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="pill-btn" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="voice" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voiceTitle">来自客户的现场评价</h2>
+        <p>以下是合作方在蓝色遵航运单系统里留下的评价摘要，按时间倒序排列。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-item">
+          <strong>仁怀某酱酒品牌 · 供应链负责人</strong>
+          <p>“蓝色遵航把整托白酒的越库流程简化成一次落地，破损率比过去低了不少，蓝色周转箱在机坪上也很容易识别。”</p>
+        </div>
+        <div class="comment-item">
+          <strong>湄潭茶叶合作社 · 发运主管</strong>
+          <p>“采茶季凌晨三点还能约到冷班，鲜叶到杭州九小时以内，蓝色遵航的温度曲线让我们对客户有了交代。”</p>
+        </div>
+        <div class="comment-item">
+          <strong>遵义跨境电商卖家 · 运营</strong>
+          <p>“蓝色遵航的清关资料预审确实省事，几次急单都在当天放行，客户端的节点更新也很及时。”</p>
+        </div>
+        <div id="moreComments">
+          <div class="comment-item">
+            <strong>成都电子产品贸易商 · 物流经理</strong>
+            <p>“成渝短驳三班制很稳，早上出货晚上到成都双流，蓝色遵航的班表基本没让我们改过计划。”</p>
+          </div>
+          <div class="comment-item">
+            <strong>遵义医疗机构 · 采购专员</strong>
+            <p>“药品温区全程 2–8℃，超温预警推送很快，蓝色遵航值班人员的响应速度值得肯定。”</p>
+          </div>
+        </div>
+        <button class="pill-btn" id="moreBtn" aria-expanded="false">展开更多评价</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="collapse-sec" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于蓝色遵航的常见问题</h2>
+        <p>以下问题来自实际询价场景，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>蓝色遵航支持哪些类型的遵义航空货运货物？</summary>
+          <p>蓝色遵航常规承运一般贸易货物、药品与医疗器械冷链货、酱香白酒整箱货、生鲜茶鲜叶及跨境电商包裹。危险品与禁止运输物品需提前书面确认，蓝色遵航会依据航空运输规则给出可行性判断。</p>
+        </details>
+        <details>
+          <summary>蓝色遵航的报价包含哪些费用？</summary>
+          <p>蓝色遵航报价通常包含干线航空运费、操作费、蓝色温控箱使用费（冷链货）与基础保价费。目的地的派送费、口岸查验产生的额外费用会单独列明，签发运单前全部确认。</p>
+        </details>
+        <details>
+          <summary>如何查询蓝色遵航运单实时节点？</summary>
+          <p>发货后蓝色遵航会提供运单号与查询入口，客户端可查看揽收、出港、落地、分拨、派送五个节点，冷链货额外提供温度曲线下载。异常节点会同步推送至预留的联系方式。</p>
+        </details>
+        <details>
+          <summary>蓝色遵航跨境清关需要准备哪些资料？</summary>
+          <p>出口包裹需提供商品清单、申报价值、收件信息与必要资质文件；蓝色遵航在集货时完成资料预审，缺件会提前告知，避免在口岸留存耽误时效。</p>
+        </details>
+        <details>
+          <summary>蓝色遵航是否有最低起运量要求？</summary>
+          <p>蓝色遵航支持小票货物拼舱，单票最低重量按航线不同设定。冷链类货物因温控箱占用空间，起运门槛略高于普货，具体可在联系页面勾选货物类型后获取对应说明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="kicker" style="color:#9fd2fb">Contact</span>
+          <h2 id="contactTitle">把下一票货交给蓝色遵航</h2>
+          <p>留下货物类型与目的地，蓝色遵航的路线负责人会在一个工作日内给出时效与报价建议。遵义本地客户可预约到城区仓库实地看货，机场侧仓也支持预约参观。</p>
+          <p>地址：贵州省遵义市新蒲新区航空物流园 B 区 3 号楼 · 基地：遵义新舟机场货运站</p>
+        </div>
+        <form class="cta-form" id="quoteForm" novalidate>
+          <label for="qName">联系人</label>
+          <input id="qName" name="name" type="text" placeholder="请输入您的称呼" autocomplete="name">
+          <label for="qPhone">联系电话</label>
+          <input id="qPhone" name="phone" type="tel" placeholder="用于回电确认时效" autocomplete="tel">
+          <label for="qCargo">货物类型与目的地</label>
+          <input id="qCargo" name="cargo" type="text" placeholder="例如：冷链药品 / 上海">
+          <button class="btn btn-primary" type="submit">提交询价需求</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>蓝色遵航</h4>
+        <p style="font-size:.9rem;color:#bdd5f2">蓝色遵航立足遵义，提供遵义航空货运、蓝色系冷链运输、仓配一体与跨境电商清关服务，服务贵州及西南地区企业客户。</p>
+      </div>
+      <div>
+        <h4>业务</h4>
+        <ul>
+          <li><a href="#services">遵义航空货运</a></li>
+          <li><a href="#cold">蓝色系冷链运输</a></li>
+          <li><a href="#services">仓配一体服务</a></li>
+          <li><a href="#services">跨境电商清关</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>导航</h4>
+        <ul>
+          <li><a href="#routes">航线网络</a></li>
+          <li><a href="#news">动态与观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>地址：遵义市新蒲新区航空物流园 B 区 3 号楼</li>
+          <li>基地：遵义新舟机场货运站</li>
+          <li>邮箱：service@lansesunhang.example</li>
+          <li>服务时间：每日 07:00–23:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蓝色遵航 · 遵义航空货运与蓝色系航空物流服务</span>
+      <span>本页信息更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"蓝色遵航",
+  "alternateName":"蓝色遵航航空物流",
+  "url":"https://www.lansesunhang.example/",
+  "description":"蓝色遵航提供遵义航空货运、蓝色系冷链运输、仓配一体与跨境电商清关服务。",
+  "areaServed":["贵州","遵义","西南地区"],
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"新蒲新区航空物流园 B 区 3 号楼",
+    "addressLocality":"遵义市",
+    "addressRegion":"贵州省",
+    "addressCountry":"CN"
+  },
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"客户服务",
+    "email":"service@lansesunhang.example",
+    "availableLanguage":"zh-CN"
+  },
+  "knowsAbout":["遵义航空货运","蓝色系航空物流","冷链运输","跨境电商清关"]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 航线筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#roadmapList .route-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.dataset.cat === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeCount.textContent = liked ? '129' : '128';
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持蓝色遵航' : '已取消点赞');
+  });
+
+  // 收藏
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已收藏本页，方便随时查看' : '已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    } else {
+      showToast('可通过复制链接分享给同事或客户');
+    }
+  });
+
+  // 评论展开
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var open = moreComments.style.display === 'block';
+    moreComments.style.display = open ? 'none' : 'block';
+    moreBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    moreBtn.textContent = open ? '展开更多评价' : '收起评价';
+  });
+
+  // 询价表单校验
+  var form = document.getElementById('quoteForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('qName').value.trim();
+    var phone = document.getElementById('qPhone').value.trim();
+    var cargo = document.getElementById('qCargo').value.trim();
+    if(!name || !cargo){
+      msg.textContent = '请填写联系人称呼与货物类型、目的地。';
+      return;
+    }
+    if(!/^[\d\-\+\s]{7,20}$/.test(phone)){
+      msg.textContent = '请填写有效的联系电话，便于蓝色遵航回电确认时效。';
+      return;
+    }
+    msg.textContent = '已收到您的需求，蓝色遵航路线负责人将在一个工作日内联系您。';
+    form.reset();
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
